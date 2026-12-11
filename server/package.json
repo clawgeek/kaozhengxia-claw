@@ -15,7 +15,7 @@
     "reset": "node src/seed.js --reset"
   },
   "dependencies": {
-    "@fastify/static": "^8.0.4",
+    "@fastify/static": "^11.0.0",
     "fastify": "^5.2.1",
     "ioredis": "^5.4.2",
     "pg": "^8.13.1"
